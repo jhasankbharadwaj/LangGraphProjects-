@@ -1,0 +1,13 @@
+# TOML was previously used, but here are the dependencies in requirements.txt format.
+# A requirements.txt file is a simple list of packages to be installed by pip.
+
+groq>=0.31.0           # Fast inference for LLMs via Groq Cloud API
+langchain>=0.3.27      # Main framework for chaining LLM components together
+langchain-core>=0.3.72 # Fundamental interfaces and logic used across LangChain
+langchain-groq>=0.3.7  # Specialized LangChain tools for Groq models
+langgraph>=0.6.3       # Building complex, stateful AI agents and workflows
+pip>=25.2              # The standard package manager for Python
+pydantic>=2.11.7       # Robust data validation and parsing using type hints
+python-dotenv>=1.1.1   # Securely managing API keys and secrets via .env files
+ollama                 # Interface for running and downloading open-source models locally
+langchain-community
